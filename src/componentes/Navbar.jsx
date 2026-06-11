@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 function Navbar(){
  return(
     <div className="bg-success text-white">
@@ -11,16 +12,16 @@ function Navbar(){
                     <div className="collapse navbar-collapse" id="navbarNav">
                         <ul className="navbar-nav">
                             <li className="nav-item">
-                                <a className="nav-link active text-white" aria-current="page" href={"/"}>Bienvenida</a>
+                                <Link className="nav-link active text-white" aria-current="page" to={"/"}>Bienvenida</Link>
                             </li>
                             <li className="nav-item">
-                                <a className="nav-link text-white" href={"/historia"}>Historia</a>
+                                <Link className="nav-link text-white" to={"/historia"}>Historia</Link>
                             </li>
                             <li className="nav-item">
-                                <a className="nav-link text-white" href={"/personajes"}>Personajes</a>
+                                <Link className="nav-link text-white" to={"/personajes"}>Personajes</Link>
                             </li>
                             <li className="nav-item">
-                                <a className="nav-link text-white" href={"/feriado"}>Feriado</a>
+                                <Link className="nav-link text-white" to={"/feriado"}>Feriado</Link>
                             </li>
                         </ul>
                     </div>
